@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BT Importer</title>
+
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+background:#f4f4f4;
+color:#333;
+}
+
+header{
+background:#0B5ED7;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+nav{
+background:#222;
+padding:15px;
+text-align:center;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-weight:bold;
+}
+
+.hero{
+padding:60px;
+text-align:center;
+background:white;
+}
+
+.products{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:white;
+width:300px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+padding:20px;
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.btn{
+display:inline-block;
+background:#25D366;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:5px;
+margin-top:15px;
+}
+
+footer{
+background:#222;
+color:white;
+padding:30px;
+text-align:center;
+margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>BT Importer</h1>
+
+<p>Importation depuis la Chine - Vente de vêtements et pièces automobiles</p>
+
+</header>
+
+<nav>
+
+<a href="#">Accueil</a>
+
+<a href="#">Produits</a>
+
+<a href="#">Importation</a>
+
+<a href="#">Contact</a>
+
+</nav>
+
+<section class="hero">
+
+<h2>Bienvenue chez BT Importer</h2>
+
+<p>
+
+Nous importons des produits de qualité depuis la Chine et proposons des vêtements, pièces automobiles et d'autres produits à des prix compétitifs.
+
+</p>
+
+</section>
+
+<section class="products">
+
+<div class="card">
+
+<img src="https://via.placeholder.com/300x200?text=Vêtements">
+
+<h2>Vêtements</h2>
+
+<p>Mode Homme, Femme et Enfant.</p>
+
+<a class="btn" href="https://wa.me/237641377565">
+
+Commander
+
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="https://via.placeholder.com/300x200?text=Pièces+Auto">
+
+<h2>Pièces automobiles</h2>
+
+<p>Pièces neuves de qualité.</p>
+
+<a class="btn" href="https://wa.me/237641377565">
+
+Commander
+
+</a>
+
+</div>
+
+<div class="card">
+
+<img src="https://via.placeholder.com/300x200?text=Importation">
+
+<h2>Importation</h2>
+
+<p>Nous importons vos produits depuis la Chine.</p>
+
+<a class="btn" href="https://wa.me/447520664960">
+
+Nous contacter
+
+</a>
+
+</div>
+
+</section>
+
+<section style="padding:40px;text-align:center;">
+
+<h2>Pays desservis</h2>
+
+<p>
+
+Afrique centrale • Europe • Amérique
+
+</p>
+
+</section>
+
+<footer>
+
+<h2>Contact</h2>
+
+<p>
+
+WhatsApp UK : +44 7520 664960
+
+</p>
+
+<p>
+
+WhatsApp Cameroun : +237 641 377 565
+
+</p>
+
+<p>
+
+Email : brayantchatat5@gmail.com
+
+</p>
+
+<p>
+
+© 2026 BT Importer - Tous droits réservés.
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
